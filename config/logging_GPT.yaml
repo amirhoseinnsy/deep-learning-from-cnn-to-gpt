@@ -1,0 +1,38 @@
+logs:
+- '[2025-06-08 16:46:00] Epoch 1/5000 | Train Loss: 1.5880 | Train Acc: 0.5170 | Val
+  Loss: 1.3598 | Val Acc: 0.5755'
+logs:
+- '[2025-06-08 16:49:46] Epoch 2/5000 | Train Loss: 1.3376 | Train Acc: 0.5801 | Val
+  Loss: 1.2791 | Val Acc: 0.5984'
+logs:
+- '[2025-06-08 16:53:33] Epoch 3/5000 | Train Loss: 1.2788 | Train Acc: 0.5957 | Val
+  Loss: 1.2411 | Val Acc: 0.6083'
+logs:
+- '[2025-06-08 16:57:18] Epoch 4/5000 | Train Loss: 1.2477 | Train Acc: 0.6044 | Val
+  Loss: 1.2225 | Val Acc: 0.6136'
+logs:
+- '[2025-06-08 17:01:03] Epoch 5/5000 | Train Loss: 1.2263 | Train Acc: 0.6102 | Val
+  Loss: 1.2068 | Val Acc: 0.6180'
+logs:
+- '[2025-06-08 17:04:51] Epoch 6/5000 | Train Loss: 1.2115 | Train Acc: 0.6141 | Val
+  Loss: 1.1949 | Val Acc: 0.6211'
+logs:
+- '[2025-06-08 17:08:37] Epoch 7/5000 | Train Loss: 1.2005 | Train Acc: 0.6172 | Val
+  Loss: 1.1911 | Val Acc: 0.6217'
+logs:
+- '[2025-06-08 17:12:29] Epoch 8/5000 | Train Loss: 1.1918 | Train Acc: 0.6193 | Val
+  Loss: 1.1835 | Val Acc: 0.6251'
+logs:
+- '[2025-06-08 17:16:19] Epoch 9/5000 | Train Loss: 1.1832 | Train Acc: 0.6216 | Val
+  Loss: 1.1769 | Val Acc: 0.6267'
+logs:
+- '[2025-06-08 17:20:08] Epoch 10/5000 | Train Loss: 1.1765 | Train Acc: 0.6236 |
+  Val Loss: 1.1745 | Val Acc: 0.6260'
+logs:
+- '[2025-06-08 17:23:57] Epoch 11/5000 | Train Loss: 1.1704 | Train Acc: 0.6254 |
+  Val Loss: 1.1647 | Val Acc: 0.6298'
+logs:
+- '[2025-06-08 17:27:47] Epoch 12/5000 | Train Loss: 1.1657 | Train Acc: 0.6268 |
+  Val Loss: 1.1686 | Val Acc: 0.6285'
+logs:
+- '[2025-06-08 17:27:47] Training Time: 0:45:38.944380'
